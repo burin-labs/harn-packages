@@ -123,18 +123,6 @@ calling run if it does not succeed. The trigger is hosted once in the
 organization repository rather than copied into every package repository, and
 the token it uses can only dispatch: writing the index stays here.
 
-## Downstream projection
-
-This repository is the source of truth for the index. `harn-cloud` carries a
-fleet-projected copy at `package-index/harn-package-index.toml`, propagated by
-the nightly fleet-convergence run rather than by anything here.
-
-Do not read, diff, or edit that copy as part of index work, and do not treat a
-difference between the two as index drift. A change merged here reaches
-`harn-cloud` at the next nightly convergence, so the two are expected to differ
-for up to a day. The reconciler deliberately looks only at this repository's
-index and at upstream package repositories.
-
 ## Pages
 
 Merges to `main` publish only `harn-package-index.toml`, `CNAME`, and
