@@ -46,3 +46,8 @@ verifier owns the registry contract: strict schema validation, package and
 version identity, provenance/repository coherence, immutable tag/commit
 binding, and remote resolution. CI publishes its structured verification
 receipt as an artifact.
+
+## License
+
+Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or
+[MIT license](LICENSE-MIT), at your option.
